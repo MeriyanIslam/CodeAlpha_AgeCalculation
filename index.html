@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Age Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🎂 Age Calculator</h2>
+
+    <label>Date of birth</label><br>
+    <input type="date" id="dob"><br><br>
+
+    <label>Calculate age on</label><br>
+    <input type="date" id="calcDate"><br><br>
+
+    <label>Show result in</label><br>
+    <select id="unit">
+      <option value="years">years</option>
+      <option value="months">months</option>
+      <option value="days">days</option>
+      <option value="hours">hours</option>
+      <option value="minutes">minutes</option>
+      <option value="seconds">seconds</option>
+    </select><br><br>
+
+    <button onclick="calculateAge()">Calculate</button>
+
+    <div class="result" id="result"></div>
+    <div class="next-birthday" id="nextBirthday"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
